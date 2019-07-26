@@ -1,0 +1,91 @@
+# Hotel Reservation System - Git Ignore File
+# Ignore temporary, backup, and development files
+
+# Development and Testing Files
+test_*.php
+*_test.php
+debug_*.php
+audit_*.php
+
+# Documentation and Reports
+*.md
+AUDIT_REPORT.*
+*_REPORT.*
+*_FIX.*
+CONSOLIDATION_*
+
+# Database Backups and Duplicates
+schema_backup.sql
+schema_final.sql
+*_backup.sql
+database_*.sql
+
+# Batch Files and Scripts
+*.bat
+*.cmd
+db_manager.*
+backup_database.*
+import_database.*
+
+# Temporary Files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Log Files
+*.log
+error.log
+access.log
+
+# Configuration (sensitive)
+# config.php  # Uncomment if you want to ignore config file
+
+# Upload Directories (if any)
+uploads/temp/
+uploads/backup/
+
+# Cache and Session Files
+cache/
+sessions/
+tmp/
+
+# Environment Files
+.env
+.env.local
+.env.production
+
+# Composer (if used)
+vendor/
+composer.lock
+
+# NPM (if used)
+node_modules/
+package-lock.json
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Documentation exports
+*.pdf
+*.docx
+*.xlsx
+
+# Development utilities
+import_instructions.*
+db_connection_test.*
+structure_audit.*
